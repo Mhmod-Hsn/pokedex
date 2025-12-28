@@ -1,50 +1,69 @@
-# Welcome to your Expo app 👋
+# Pokedex App
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+A beautiful and modern Pokedex application built with React Native, Expo, and TypeScript. Browse Pokemon, view details, and explore stats in a clean user interface.
 
-## Get started
+## Gallery
 
-1. Install dependencies
+<div style="display: flex; flex-direction: row; gap: 10px;">
+  <img src="./screenshots/preview-1.png" width="300" alt="App Preview 1">
+  <img src="./screenshots/preview-2.png" width="300" alt="App Preview 2">
+</div>
 
+## Features
+
+- **Pokemon List**: Browse a comprehensive list of Pokemon.
+- **Detailed View**: View stats, abilities, physical attributes, and types.
+- **Modern UI**: Clean, responsive design with smooth interactions.
+- **Search**: (If applicable, or "Easy Navigation")
+
+## Tech Stack
+
+- **Framework**: [React Native](https://reactnative.dev/) & [Expo](https://expo.dev/)
+- **Routing**: [Expo Router](https://docs.expo.dev/router/introduction/)
+- **Language**: [TypeScript](https://www.typescriptlang.org/)
+- **Styling**: Structured components with React Native Styles
+- **Package Manager**: pnpm
+
+## Getting Started
+
+### Prerequisites
+
+- Node.js installed
+- pnpm installed (`npm install -g pnpm`)
+- iOS Simulator (Mac) or Android Emulator setup
+
+### Installation
+
+1. Clone the repository:
    ```bash
-   npm install
+   git clone <repository-url>
+   cd pokedex
    ```
 
-2. Start the app
-
+2. Install dependencies:
    ```bash
-   npx expo start
+   pnpm install
    ```
 
-In the output, you'll find options to open the app in a
+3. Run the application:
+   ```bash
+   pnpm start
+   ```
 
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
+### Running on Devices
 
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
+- **iOS**: `pnpm ios`
+- **Android**: `pnpm android`
+- **Web**: `pnpm web`
 
-## Get a fresh project
+## Project Structure
 
-When you're ready, run:
+- `app/`: Expo Router pages and layouts
+- `components/`: Reusable UI components
+- `services/`: API integration (Pokemon API)
+- `types.ts`: TypeScript definitions
+- `screenshots/`: App previews
 
-```bash
-npm run reset-project
-```
+## License
 
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
-
-## Learn more
-
-To learn more about developing your project with Expo, look at the following resources:
-
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
-
-## Join the community
-
-Join our community of developers creating universal apps.
-
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+MIT
